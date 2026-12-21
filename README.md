@@ -39,36 +39,36 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 <img src="https://udaykiran.dev/assets/tech-stack/nextjs2-dark.svg" height="50" width="50" title="Next.js">
 </a>
 
-<a href="https://www.python.org/" target="_blank"> 
-<img src="https://github.com/pransandip/pransandip/blob/main/logos/python.png?raw=true" height="50" width="50">
+<a href="https://www.tailwindcss.com/" target="_blank"> 
+<img src="https://udaykiran.dev/assets/tech-stack/tailwindcss.svg" height="50" width="50" title="Tailwind CSS">
 </a>
 
-<a href="https://www.djangoproject.com/" target="_blank">
-<img src="https://github.com/pransandip/pransandip/blob/main/logos/django.jpg" height="50" width="50">
+<a href="https://www.shadcn.com/" target="_blank">
+<img src="https://udaykiran.dev/assets/tech-stack/shadcn-ui-dark.svg" height="50" width="50" title="ShadCN UI">
+</a>
+
+<a href="https://www.reduxjs.org/" target="_blank">
+<img src="https://udaykiran.dev/assets/tech-stack/redux.svg"    height="50" width="50" title="Redux">
+</a>
+
+<a href="https://reactrouter.com/" target="_blank">
+<img src="https://udaykiran.dev/assets/tech-stack/react-router-dark.svg" height="50" width="50" title="React Router">
 </a>
 
 <a href="https://www.docker.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg"    height="50" width="50">
+<img src="https://udaykiran.dev/assets/tech-stack/docker.svg" height="50" width="50" title="Docker">
 </a>
 
-
-<a href="https://html.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" height="50" width="50">
-</a>
-<a href="https://cloud.google.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" height="50" width="50">
-</a>
-
-<a href="https://www.heroku.com/" target="_blank">
-<img src="https://github.com/pransandip/pransandip/blob/main/logos/Heroku.png?raw=true" height="50" width="50">
-</a>
-
-<a href="https://kubernetes.io/" target="_blank">
-<img src="https://raw.githubusercontent.com/github/explore/01ea2a586e5da744792d0ccfce2f68b861f29301/topics/kubernetes/kubernetes.png" height="50" width="50">
+<a href="https://fastify.dev/" target="_blank">
+<img src="https://avatars.githubusercontent.com/u/24939410?s=200&v=4" height="50" width="50" title="Fastify">
 </a>
 
 <a href="https://www.mongodb.com/" target="_blank">
-<img src="https://img.icons8.com/color/452/mongodb.png" height="50" width="50">
+<img src="https://img.icons8.com/color/452/mongodb.png" height="50" width="50" title="MongoDB">
+</a>
+
+<a href="https://www.prisma.io/" target="_blank">
+<img src="https://avatars.githubusercontent.com/u/17219288?s=60&v=4" height="50" width="50" title="Prisma">
 </a>
 </p>
 
