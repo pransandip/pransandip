@@ -86,8 +86,8 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/aws-color.svg" height="50" width="50" title="AWS">
 </a>
 
-<a href="https://pytorch.org/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" height="50" width="50">
+<a href="https://github.com/features/copilot" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/github-copilot.svg" height="50" width="50" title="GitHub Copilot">
 </a>
 
 <a href="https://code.visualstudio.com/" target="_blank">
