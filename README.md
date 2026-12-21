@@ -118,7 +118,6 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 </a>
 </p>
 </div>
-<br>
 
 ## 🏆 Github Status
 <img  src="https://github-readme-stats-zeta-woad.vercel.app/api?username=pransandip&hide=contribs&count_private=true&show_icons=true&hide_border=false&theme=vue" width="50%" align="right" >
