@@ -1,8 +1,7 @@
 ## Hi there :wave:
 I'm a Full Stack Software Engineer with 5+ years of experience building scalable web applications, backend services, microservices, SaaS products, and business platforms. 
 <br />
-<br />
-I build scalable web applications and AI-powered products, Specialize in modern JavaScript and TypeScript Stack. I like to automate things, building pipelines, exploring scalability problems and improving efficiency and performance. You could follow me on Twitter at [@RySandip](https://twitter.com/RySandip) and on [LinkedIn](https://www.linkedin.com/in/pransandip)
+I Build scalable web applications and AI-powered products, Specialize in modern JavaScript and TypeScript Stack. I like to automate things, building pipelines, exploring scalability problems and improving efficiency and performance. You could follow me on Twitter at [@RySandip](https://twitter.com/RySandip) and on [LinkedIn](https://www.linkedin.com/in/pransandip)
 
 
 ![](https://komarev.com/ghpvc/?username=pransandip&style=flat)
