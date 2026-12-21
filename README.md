@@ -90,32 +90,28 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/github-copilot-dark.svg" height="50" width="50" title="GitHub Copilot">
 </a>
 
-<a href="https://code.visualstudio.com/" target="_blank">
-<img src="https://github.com/Subhampreet/Subhampreet/blob/master/logos/vs.png?raw=true" height="50" width="50">
-</a>
-
 <a href="https://www.linux.org/" target="_blank">
-<img src="https://github.com/pransandip/pransandip/blob/main/logos/Linux.png?raw=true" height="50" width="50">
+<img src="https://github.com/pransandip/pransandip/blob/main/logos/Linux.png?raw=true" height="50" width="50" title="Linux">
 </a>
 
 <a href="https://git-scm.com/" target="_blank">
-<img src="https://github.com/Subhampreet/Subhampreet/blob/master/logos/git.png?raw=true" height="50" width="50">
+<img src="https://github.com/Subhampreet/Subhampreet/blob/master/logos/git.png?raw=true" height="50" width="50" title="Git">
 </a>
 
-<a href="https://getbootstrap.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" height="50" width="50">
+<a href="https://www.postgresql.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/postgresql.png" height="50" width="50" title="PostgreSQL">
 </a>
 
-<a href="https://www.postman.com/" target="_blank">
-<img src="https://github.com/pransandip/pransandip/blob/main/logos/postman.png?raw=true" height="50" width="50">
+<a href="https://redis.io/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/redis.svg" height="50" width="50" title="Redis">
 </a>
 
-<a href="https://scikit-learn.org/stable/" target="_blank">
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" height="50" width="50">
+<a href="https://pnpm.io/" target="_blank">
+<img src="https://cdn.simpleicons.org/pnpm/F69220" height="50" width="50" title="pnpm">
 </a>
 
-<a href="https://numpy.org/" target="_blank">
-<img src="https://github.com/pransandip/pransandip/blob/main/logos/numpy_github.png?raw=true" height="50" width="50"> 
+<a href="https://code.visualstudio.com/" target="_blank">
+<img src="https://github.com/Subhampreet/Subhampreet/blob/master/logos/vs.png?raw=true" height="50" width="50" title="Visual Studio Code">
 </a>
 </p>
 </div>
