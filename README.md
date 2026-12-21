@@ -17,7 +17,6 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
    * Cloud & CI/CD implementation
    * AI/LLM integration into real-world products
 * 📫 How to reach me [Mail](mailto:pransandip@gmail.com)
-<br />
 
 ## 🛠️ Languages and Tools:
 <div align="center">
