@@ -1,20 +1,21 @@
 ## Hi there :wave:
 I'm a Full Stack Software Engineer with 5+ years of experience building scalable web applications, backend services, microservices, SaaS products, and business platforms. 
 <br />
-I like automating things, building pipelines, exploring scalability problems and improving efficiency and performance. You could follow me on Twitter at [@RySandip](https://twitter.com/RySandip). Other than Data Science and Machine Learning I'm a Self-taught Full-Stack Developer. You could also follow me on [LinkedIn](https://www.linkedin.com/in/pransandip)
+<br />
+I build scalable web applications and AI-powered products, Specialize in modern JavaScript and TypeScript Stack. I like to automate things, building pipelines, exploring scalability problems and improving efficiency and performance. You could follow me on Twitter at [@RySandip](https://twitter.com/RySandip) and on [LinkedIn](https://www.linkedin.com/in/pransandip)
 
 
 ![](https://komarev.com/ghpvc/?username=pransandip&style=flat)
-![](https://img.shields.io/badge/focus-MLOps-3c9)
+![](https://img.shields.io/badge/Focus-AI/LLMs-3c9)
 
 <img width="50%" align="right" alt="Github Image" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
-*  📝 Checkout my [Resume](https://drive.google.com/file/d/1CLM1eM_Be7OPyMBsJ286xuYmVhr0kTuF/view?usp=sharing)
-*  🧠 I have technical experience and interest in -
-   * Natural Language Processing
-   * Recommendation System
-   * MLOps
-   * Full-Stack Development
+*  📝 Checkout my [Resume](https://drive.google.com/file/d/1So05qm3EzW3XwMuo517_5eLjqg0rIcUc/view?usp=sharing)
+*  🧠 I have technical experience and expertise in -
+   * Full-stack application development
+   * Scalable backend & API architecture
+   * Cloud & CI/CD implementation
+   * AI/LLM integration into real-world products
 * 📫 How to reach me [Mail](mailto:pransandip@gmail.com)
 <br />
 
