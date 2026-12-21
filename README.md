@@ -102,6 +102,10 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 <img src="https://github.com/Subhampreet/Subhampreet/blob/master/logos/git.png?raw=true" height="50" width="50" title="Git">
 </a>
 
+<a href="https://turborepo.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/turborepo.svg" height="50" width="50" title="Turborepo">
+</a>
+
 <a href="https://www.postgresql.org/" target="_blank">
 <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/postgresql.png" height="50" width="50" title="PostgreSQL">
 </a>
