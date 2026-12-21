@@ -74,12 +74,12 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 
 <br>
 <p>
-<a href="https://flask.palletsprojects.com/en/2.1.x/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" height="50" width="50"> 
+<a href="https://claude.com/" target="_blank">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" height="50" width="50" title="Claude AI"> 
 </a>
 
-<a href="https://www.tensorflow.org/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" height="50" width="50">
+<a href="https://github.com/features/copilot" target="_blank">
+<img src="https://www.it-labs.com/wp-content/uploads/2023/05/GitHub-Copilot-logo-1040x650-1.png" height="50" width="50" title="GitHub Copilot">
 </a>
 
 <a href="https://aws.amazon.com/" target="_blank">
