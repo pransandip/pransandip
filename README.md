@@ -22,18 +22,22 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 ## 🛠️ Languages and Tools:
 <div align="center">
 <p> 
-<a href="https://www.javascript.com/" target="_blank"> 
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" height="50" width="50"> </a>
+<a href="https://www.typescriptlang.org/" target="_blank"> 
+<img src="https://explore-feed.github.com/topics/typescript/typescript.png" height="50" width="50" title="TypeScript"> </a>
 
-<a href="https://reactjs.org/" target="_blank"> 
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" height="50" width="50"></a>
+<a href="https://www.javascript.com/" target="_blank"> 
+<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" height="50" width="50" title="JavaScript"> </a>
 
 <a href="https://nodejs.org/en/docs/guides/getting-started-guide/" target="_blank">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" height="50" width="50">
+<img src="https://udaykiran.dev/assets/tech-stack/nodejs.svg" height="50" width="50" title="Node.js">
 </a>
 
-<a href="https://jupyter.org/" target="_blank"> 
-<img src="https://www.vectorlogo.zone/logos/jupyter/jupyter-icon.svg" height="50" width="50"></a>
+<a href="https://reactjs.org/" target="_blank"> 
+<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" height="50" width="50" title="React"></a>
+
+<a href="https://nextjs.org/" target="_blank"> 
+<img src="https://udaykiran.dev/assets/tech-stack/nextjs2-dark.svg" height="50" width="50" title="Next.js">
+</a>
 
 <a href="https://www.python.org/" target="_blank"> 
 <img src="https://github.com/pransandip/pransandip/blob/main/logos/python.png?raw=true" height="50" width="50">
