@@ -78,12 +78,12 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" height="50" width="50" title="Claude AI"> 
 </a>
 
-<a href="https://github.com/features/copilot" target="_blank">
-<img src="https://github.gallerycdn.vsassets.io/extensions/github/copilotvs/1.206.0.0/1719349649662/Microsoft.VisualStudio.Services.Icons.Default" height="50" width="50" title="GitHub Copilot">
+<a href="https://sequelize.org/" target="_blank">
+<img src="https://sequelize.org/img/logo.svg" height="50" width="50" title="Sequelize">
 </a>
 
 <a href="https://aws.amazon.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png" height="50" width="50">
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/aws-color.svg" height="50" width="50" title="AWS">
 </a>
 
 <a href="https://pytorch.org/" target="_blank">
