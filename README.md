@@ -47,8 +47,8 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 <img src="https://udaykiran.dev/assets/tech-stack/shadcn-ui-dark.svg" height="50" width="50" title="ShadCN UI">
 </a>
 
-<a href="https://www.reduxjs.org/" target="_blank">
-<img src="https://udaykiran.dev/assets/tech-stack/redux.svg"    height="50" width="50" title="Redux">
+<a href="https://redux.js.org/toolkit" target="_blank">
+<img src="https://udaykiran.dev/assets/tech-stack/redux.svg"    height="50" width="50" title="Redux Toolkit">
 </a>
 
 <a href="https://reactrouter.com/" target="_blank">
