@@ -82,6 +82,10 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 <img src="https://sequelize.org/img/logo.svg" height="50" width="50" title="Sequelize">
 </a>
 
+<a href="https://vitest.dev/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/vitest.png" height="50" width="50" title="Vitest">
+</a>
+
 <a href="https://aws.amazon.com/" target="_blank">
 <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/dark/aws-color.png" height="50" width="50" title="AWS">
 </a>
