@@ -123,7 +123,7 @@ I am Sandy, I am a Full Stack Developer & Data Science Practitioner and I love t
 
 
 
-💬 You can also find me on..
+<!-- 💬 You can also find me on..
 
-![Twitter Follow](https://img.shields.io/twitter/follow/RySandip?label=%40RySandip&style=social "follow me on Twitter")&nbsp;&nbsp; [![](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=black&color=grey)](https://medium.com/@pransandip "Read my blogs on Medium")&nbsp;&nbsp;   <a href="https://www.linkedin.com/in/pransandip/"><img src=https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg height="20px"/><a/>
+![Twitter Follow](https://img.shields.io/twitter/follow/RySandip?label=%40RySandip&style=social "follow me on Twitter")&nbsp;&nbsp; [![](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=black&color=grey)](https://medium.com/@pransandip "Read my blogs on Medium")&nbsp;&nbsp;   <a href="https://www.linkedin.com/in/pransandip/"><img src=https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg height="20px"/><a/> -->
 
