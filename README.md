@@ -25,7 +25,7 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 <a href="https://www.typescriptlang.org/" target="_blank"> 
 <img src="https://explore-feed.github.com/topics/typescript/typescript.png" height="50" width="50" title="TypeScript"> </a>
 
-<a href="https://www.javascript.com/" target="_blank"> 
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
 <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" height="50" width="50" title="JavaScript"> </a>
 
 <a href="https://nodejs.org/en/docs/guides/getting-started-guide/" target="_blank">
