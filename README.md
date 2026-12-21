@@ -79,7 +79,7 @@ I Build scalable web applications and AI-powered products, Specialize in modern 
 </a>
 
 <a href="https://github.com/features/copilot" target="_blank">
-<img src="https://www.it-labs.com/wp-content/uploads/2023/05/GitHub-Copilot-logo-1040x650-1.png" height="50" width="50" title="GitHub Copilot">
+<img src="https://github.gallerycdn.vsassets.io/extensions/github/copilotvs/1.206.0.0/1719349649662/Microsoft.VisualStudio.Services.Icons.Default" height="50" width="50" title="GitHub Copilot">
 </a>
 
 <a href="https://aws.amazon.com/" target="_blank">
