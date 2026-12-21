@@ -118,12 +118,10 @@ I am Sandy, I am a Full Stack Developer & Data Science Practitioner and I love t
 <img  src="https://github-readme-stats-zeta-woad.vercel.app/api?username=pransandip&hide=contribs&count_private=true&show_icons=true&hide_border=false&theme=vue" width="50%" align="right" >
 
 <img  src="https://github-readme-streak-stats.herokuapp.com/?user=pransandip&theme=vue" width="43%" >
-<br>
-
-## ⚡ Explore repositories:
-[![Readme Card](https://github-readme-stats-zeta-woad.vercel.app/api/pin/?username=pransandip&show_owner=true&theme=vue&repo=Advanced-Housing-Prices)](https://github.com/pransandip/Advanced-Housing-Prices)
 
 <br>
+
+
 
 💬 You can also find me on..
 
